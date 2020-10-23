@@ -100,7 +100,7 @@ struct EpisodesView: View {
 
 无需通过View的init方法传递ObservableObject，而是可以将其隐式注入到View层次结构的Environment中。通过这样做，我们为当前Environment的所有子视图访问此ObservableObject创造了机会。
 
-```
+```swift
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
